@@ -1,0 +1,12 @@
+{
+  "geode": ">=v6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "buituan.autodeco",
+  "name": "AiAutoDeco",
+  "version": "0.1.0",
+  "developer": "AiAutoDeco contributors",
+  "description": "Creates a small, review-first decoration pass around selected editor objects.",
+  "dependencies": {}
+}
